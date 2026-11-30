@@ -1,0 +1,7 @@
+# source videos are not redistributed (copyright)
+data/raw_videos/
+__pycache__/
+*.pyc
+# contains original broadcast frames: submit directly, do not publish
+data/figures/compare.mp4
+data/figures/fig2_lr_swap_frames.jpg

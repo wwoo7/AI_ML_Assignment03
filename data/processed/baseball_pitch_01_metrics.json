@@ -1,0 +1,60 @@
+{
+  "log": {
+    "swapped_frames": [
+      220,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239
+    ],
+    "spikes_removed": 433,
+    "missing_frames": [
+      236
+    ],
+    "provided_clamped_joints": 179,
+    "provided_clamped_heels": 146
+  },
+  "raw": {
+    "leg_spike_frames(>10m/s)": 10,
+    "max_leg_speed_mps": 41.786990512978456,
+    "jitter_still_mps2": 4.534032074977371,
+    "mean_acc_all_mps2": 55.509303944372306,
+    "bone_length_cv_pct": 15.780382966209883,
+    "max_pelvis_vertical_speed_mps": 0.030357465147972107,
+    "min_foot_height_m": -0.9326522946357727,
+    "throwing_wrist_peak_speed_mps": 28.13307434436118
+  },
+  "provided": {
+    "leg_spike_frames(>10m/s)": 11,
+    "max_leg_speed_mps": 44.07224352352533,
+    "jitter_still_mps2": 4.833591451574153,
+    "mean_acc_all_mps2": 59.6119266699854,
+    "bone_length_cv_pct": 15.763756467190165,
+    "max_pelvis_vertical_speed_mps": 5.739535270258784,
+    "min_foot_height_m": 0.0,
+    "throwing_wrist_peak_speed_mps": 28.109378651082235
+  },
+  "enhanced": {
+    "leg_spike_frames(>10m/s)": 0,
+    "max_leg_speed_mps": 6.5358023825658975,
+    "jitter_still_mps2": 2.0774433746905494,
+    "mean_acc_all_mps2": 16.211701444773475,
+    "bone_length_cv_pct": 8.306553657965413e-08,
+    "max_pelvis_vertical_speed_mps": 0.8569518675497068,
+    "min_foot_height_m": 0.0,
+    "throwing_wrist_peak_speed_mps": 14.724843202523756
+  }
+}
